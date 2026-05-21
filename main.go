@@ -26,4 +26,16 @@ func main() {
 	if err1 != nil || err2 != nil || err3 != nil {
 		fmt.Println("Invalid input! Enter numbers only")
 	}
+
+	cpuCost := cpu * 500
+	ramCost := ram * 200
+	storageCost := storage * 50
+
+	totalCost := cpuCost + ramCost + storageCost
+
+	if totalCost > 5000 {
+		fmt.Println("⚠️ Warning: Your configuration is expensive! ")
+	}
+
+	fmt.Printf("Monthly Cost Estimate : ₹%d\n", totalCost)
 }
